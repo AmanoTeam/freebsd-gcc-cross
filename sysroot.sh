@@ -22,7 +22,7 @@ for target in "${targets[@]}"; do
 	declare version='15.1-RELEASE'
 	
 	if [ "${target}" = 'i386' ] || [ "${target}" = 'powerpc/powerpc' ]; then
-		version='14.4-RELEASE'
+		version='14.5-RELEASE'
 	fi
 	
 	declare url="https://download.freebsd.org/releases/${target}/${version}/base.txz"
@@ -34,7 +34,7 @@ for target in "${targets[@]}"; do
 		arm64)
 			declare triplet='aarch64-unknown-freebsd15.1';;
 		i386)
-			declare triplet='i386-unknown-freebsd14.4';;
+			declare triplet='i386-unknown-freebsd14.5';;
 		powerpc/powerpc)
 			declare triplet='powerpc-unknown-freebsd14.4';;
 		powerpc/powerpc64)
