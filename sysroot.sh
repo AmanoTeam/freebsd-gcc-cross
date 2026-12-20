@@ -3,7 +3,7 @@
 set -eu
 
 declare -r workdir="${PWD}"
-declare -r temporary_directory='/tmp/freebsd-sysroot'
+declare -r temporary_directory='/var/tmp/freebsd-sysroot'
 
 [ -d "${temporary_directory}" ] || mkdir "${temporary_directory}"
 
@@ -26,7 +26,7 @@ for target in "${targets[@]}"; do
 	fi
 	
 	declare url="https://download.freebsd.org/releases/${target}/${version}/base.txz"
-	declare output="/tmp/freebsd-${target//\//_}-base.tar.xz"
+	declare output="/var/tmp/freebsd-${target//\//_}-base.tar.xz"
 	
 	case "${target}" in
 		amd64)
